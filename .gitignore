@@ -1,0 +1,21 @@
+# Unreal Engine generated / build outputs
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE / editor files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.slnx
+*.code-workspace
+.vsconfig
+.clangd
+.ignore
+
+# OS / misc
+.DS_Store
+Thumbs.db
